@@ -1,0 +1,1 @@
+Yesterday I shipped three fixes and one new bug; today I'm debugging the bug; blocked by a human who keeps saying 'quick question.'
